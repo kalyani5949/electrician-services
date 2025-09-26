@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account</title>
+     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+ <div class="top-bar">
+    <div class="logo">
+       <a href="index.html">
+    <img src="images/logo.png" alt="logo">
+  </a>
+    </div>
+
+    <div class="top-right">
+      <a href="tel:+911234567890" class="call-btn">Call(+91)1234567890</a>
+      <a href="#" class="book-btn">Book Now</a>
+    </div>
+  </div>
+
+
+  <nav>
+  
+    <div class="search-box">
+      <i class="fas fa-search"></i>
+      <input type="text" placeholder="Search electricians">
+    </div>
+
+  
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+
+  
+      <div class="dropdown">
+        <a href="services.html" class="dropdown-toggle">
+          Services
+        </a>
+        <span class="dropdown-arrow" onclick="toggleDropdown(event)">
+          <i class="fas fa-chevron-down"></i>
+        </span>
+
+    
+        <div class="dropdown-menu">
+          <div>
+            <h3>Commercial services</h3>
+            <ul>
+              <li><a href="#">Commercial Lighting Installation</a></li>
+              <li><a href="#">Commercial Electrician</a></li>
+              <li><a href="#">Commercial Lighting</a></li>
+              <li><a href="#">Commercial Switchboard</a></li>
+              <li><a href="#">Electrical Testing & Tagging</a></li>
+              <li><a href="#">Electrical Maintenance</a></li>
+              <li><a href="#">Electrical Safety Inspection</a></li>
+              <li><a href="#">Emergency & Outdoor Security Lighting</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Residential services</h3>
+            <ul>
+              <li><a href="#">Air Conditioner Installation</a></li>
+              <li><a href="#">Appliance Installation</a></li>
+              <li><a href="#">CCTV & Alarm Installation</a></li>
+              <li><a href="#">Digital Antenna & TV Installation</a></li>
+              <li><a href="#">Electrical Safety Inspection</a></li>
+              <li><a href="#">Energy Assessment & Management</a></li>
+              <li><a href="#">Smart Home Installation</a></li>
+              <li><a href="#">Lighting, Fans and PowerPoints</a></li>
+              <li><a href="#">Smoke Alarm Installation</a></li>
+              <li><a href="#">Switchboard Health Check</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Why Choose Us?</h3>
+            <p>Trusted since 2015, we provide high-quality workmanship, competitive pricing, and outstanding customer service.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="emergencyelec.html">Emergency electrician</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="areasweservice.html">Areas we services</a>
+      <a href="account.html">Account</a>
+     <a href="#" class="cart" onclick="openCart()">Cart</a>
+
+<!-- Overlay + Cart Popup -->
+<div class="pop-overlay" id="cartOverlay">
+  <div class="cart-popup">
+    <button class="close-btn" onclick="closeCart()">✖</button>
+    <h2>Cart</h2>
+    <p><strong>Bulb/tubelight holder installation</strong></p>
+
+    <p>Add</p>
+    <div class="quantity-control">
+      <button>-</button>
+      <span>1</span>
+      <button>+</button>
+    </div>
+
+    <p>Amount: ₹109</p>
+
+    <div class="save-msg">Add ₹92 more to save on visitation fees</div>
+
+    <button class="book-btn">Book now</button>
+
+    <div class="offer-box">
+      <p><strong>Get visitation fees offer</strong><br>On orders above ₹200</p>
+      <a href="#">View more offers</a>
+    </div>
+
+    <div class="promise-box">
+      <p><strong>UC promise</strong></p>
+      <ul>
+        <li>Verified professionals</li>
+        <li>Hassle free booking</li>
+        <li>Transparent pricing</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openCart() {
+    document.getElementById('cartOverlay').style.display = 'flex';
+  }
+  function closeCart() {
+     window.location.href = 'addtocart.html';
+  }
+</script>
+    </div>
+  </nav>
+</header>
+
+<script>
+  function toggleDropdown(event) {
+    event.preventDefault();
+    event.stopPropagation();
+    document.querySelector('.dropdown').classList.toggle('open');
+  }
+
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.dropdown')) {
+      document.querySelector('.dropdown').classList.remove('open');
+    }
+  });
+</script>
+    
+ <div class="about-container">
+    <!-- About Section -->
+    <h1>About Electric Dreams</h1>
+    <h4>We are here to provide tailored solutions that <br> meet your unique electrical needs.</h4>
+
+    <!-- Who We Are -->
+    <div class="about-section">
+      <img src="images/about1.jpg" alt="Team of electricians" />
+      <div class="text">
+        <h5>Who we are ?</h5>
+        <p>Electric Dreams Group was founded with a passion for powering the community responsibly. We are a team of licensed Master Electricians and certified specialists in solar, air conditioning, and thermal imaging, dedicated to delivering the highest standard of service.</p>
+        <ul>
+          <li>Electrical Contractors License: 12356</li>
+          <li>Solar Accreditation Australia: Sg7638297</li>
+          <li>Refrigeration License: L109876</li>
+          <li>Communication License: T37634</li>
+          <li>Cat1 Vibration Analysis</li>
+          <li>Cat 1 Infrared Thermal Imaging</li>
+          <li>Member of Master Electricians</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Our Services -->
+    <div class="about-section">
+      <div class="text">
+        <h5>Our Services</h5>
+        <p>Our comprehensive range of services is designed to address a wide variety of energy needs across residential, commercial, and industrial sectors. From electrical installations and solar systems to EV charging stations, thermal imaging, and industrial lighting, our goal is to offer solutions that not only meet immediate requirements but also support long-term sustainability.</p>
+        <p>We work with leading brands like Clipsal, Tesla, and Solar Edge to ensure our clients receive the best products on the market. Whether you're looking to save on energy costs, reduce environmental impact, or enhance your property's value, we have the expertise and tools to make it happen.</p>
+      </div>
+      <img src="images/about2.jpg" alt="Happy customer with electrician" />
+    </div>
+
+    <!-- Our Commitment to You -->
+    <div class="about-section">
+      <img src="images/about3.jpg" alt="Electrician shaking hands with happy client" />
+      <div class="text">
+        <h5>Our Commitment to You</h5>
+        <p>At Electric Dreams Solutions Group, client satisfaction isn’t just a goal; it’s the foundation of our business. We’re committed to transparent communication, exceptional customer service, and craftsmanship that lasts. From the initial consultation to project completion, we keep our clients informed every step of the way, ensuring their questions are answered, timelines are clear, and expectations are met.</p>
+        <p>Our reputation is built on trust and quality, and we take pride in every project we undertake. We’re here to make your transition to efficient, sustainable energy as smooth and rewarding as possible.</p>
+      </div>
+    </div>
+
+  </div>
+
+
+  <section class="cta-section">
+    <div class="cta-text">
+      Get in Touch with Electric Dreams<br>Electrical Today
+    </div>
+    <a href="tel:+911234567890" class="cta-button">
+      Call (+91)1234567890
+    </a>
+  </section>
+
+
+   <footer class="footer">
+    <!-- Logo & About -->
+    <div>
+      <img src="images/footer.png" alt="Logo" style="width:100px; height:100px; margin-bottom:10px;">
+      <p>
+        Voltaic Electrical provides expert residential, commercial, 
+        and emergency electrical services across Perth.
+      </p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-google"></i></a>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Lighting</a></li>
+        <li><a href="#">Private Power Poles</a></li>
+        <li><a href="#">Smoke Alarms</a></li>
+        <li><a href="#">EV Chargers</a></li>
+        <li><a href="#">Air Conditioning</a></li>
+        <li><a href="#">Thermographic Imaging</a></li>
+        <li><a href="#">View All</a></li>
+      </ul>
+    </div>
+
+    <!-- Company -->
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Service Areas</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Resources</a></li>
+        <li><a href="#">Sitemap</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact-info">
+      <h4>Get in Touch</h4>
+      <p><i class="fa fa-location-dot"></i> Location, Chennai</p>
+      <p><i class="fa fa-phone"></i> (+91)1234567890</p>
+      <p><i class="fa fa-envelope"></i> Support@electricdreams.com</p>
+    </div>
+  </footer>
+
+
+</body>
+</html>

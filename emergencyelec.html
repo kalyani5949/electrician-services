@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account</title>
+     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+ <div class="top-bar">
+    <div class="logo">
+      <a href="index.html">
+    <img src="images/logo.png" alt="logo">
+  </a>
+    </div>
+
+    <div class="top-right">
+      <a href="tel:+911234567890" class="call-btn">Call(+91)1234567890</a>
+      <a href="#" class="book-btn">Book Now</a>
+    </div>
+  </div>
+
+
+  <nav>
+  
+    <div class="search-box">
+      <i class="fas fa-search"></i>
+      <input type="text" placeholder="Search electricians">
+    </div>
+
+  
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+
+  
+      <div class="dropdown">
+        <a href="services.html" class="dropdown-toggle">
+          Services
+        </a>
+        <span class="dropdown-arrow" onclick="toggleDropdown(event)">
+          <i class="fas fa-chevron-down"></i>
+        </span>
+
+    
+        <div class="dropdown-menu">
+          <div>
+            <h3>Commercial services</h3>
+            <ul>
+              <li><a href="#">Commercial Lighting Installation</a></li>
+              <li><a href="#">Commercial Electrician</a></li>
+              <li><a href="#">Commercial Lighting</a></li>
+              <li><a href="#">Commercial Switchboard</a></li>
+              <li><a href="#">Electrical Testing & Tagging</a></li>
+              <li><a href="#">Electrical Maintenance</a></li>
+              <li><a href="#">Electrical Safety Inspection</a></li>
+              <li><a href="#">Emergency & Outdoor Security Lighting</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Residential services</h3>
+            <ul>
+              <li><a href="#">Air Conditioner Installation</a></li>
+              <li><a href="#">Appliance Installation</a></li>
+              <li><a href="#">CCTV & Alarm Installation</a></li>
+              <li><a href="#">Digital Antenna & TV Installation</a></li>
+              <li><a href="#">Electrical Safety Inspection</a></li>
+              <li><a href="#">Energy Assessment & Management</a></li>
+              <li><a href="#">Smart Home Installation</a></li>
+              <li><a href="#">Lighting, Fans and PowerPoints</a></li>
+              <li><a href="#">Smoke Alarm Installation</a></li>
+              <li><a href="#">Switchboard Health Check</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Why Choose Us?</h3>
+            <p>Trusted since 2015, we provide high-quality workmanship, competitive pricing, and outstanding customer service.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="emergencyelec.html">Emergency electrician</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="areasweservice.html">Areas we services</a>
+      <a href="account.html">Account</a>
+     <a href="#" class="cart" onclick="openCart()">Cart</a>
+
+<!-- Overlay + Cart Popup -->
+<div class="pop-overlay" id="cartOverlay">
+  <div class="cart-popup">
+    <button class="close-btn" onclick="closeCart()">✖</button>
+    <h2>Cart</h2>
+    <p><strong>Bulb/tubelight holder installation</strong></p>
+
+    <p>Add</p>
+    <div class="quantity-control">
+      <button>-</button>
+      <span>1</span>
+      <button>+</button>
+    </div>
+
+    <p>Amount: ₹109</p>
+
+    <div class="save-msg">Add ₹92 more to save on visitation fees</div>
+
+    <button class="book-btn">Book now</button>
+
+    <div class="offer-box">
+      <p><strong>Get visitation fees offer</strong><br>On orders above ₹200</p>
+      <a href="#">View more offers</a>
+    </div>
+
+    <div class="promise-box">
+      <p><strong>UC promise</strong></p>
+      <ul>
+        <li>Verified professionals</li>
+        <li>Hassle free booking</li>
+        <li>Transparent pricing</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openCart() {
+    document.getElementById('cartOverlay').style.display = 'flex';
+  }
+  function closeCart() {
+    window.location.href = 'addtocart.html';
+  }
+</script>
+    </div>
+  </nav>
+</header>
+
+<script>
+  function toggleDropdown(event) {
+    event.preventDefault();
+    event.stopPropagation();
+    document.querySelector('.dropdown').classList.toggle('open');
+  }
+
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.dropdown')) {
+      document.querySelector('.dropdown').classList.remove('open');
+    }
+  });
+</script>
+   
+
+ <div class="emer-image-container">
+    <img src="images/emergencyhero.jpg" alt="Red Van 24/7">
+  </div>
+
+   <section class="emergency-section">
+
+    <div class="emergency-left">
+      <h2>Professional Emergency Electrician - Fast & Reliable</h2>
+      <p>24-hour Electrician In Electric dreams. Call Our Professional Electricians Now To Get Help Fast</p>
+      
+      <div class="emergency-stars">★★★★★</div>
+      <div class="emergency-reviews">Over 215 google reviews</div>
+      
+     
+      <div class="emergency-media">
+        <div class="emergency-image">
+          <img src="images/emergency1.jpg" alt="Emergency Electrician">
+        </div>
+        <a href="tel:+911234567890" class="emergency-call-btn">Call: (+91)1234567890</a>
+      </div>
+    </div>
+
+  
+    <div class="emergency-form-box">
+      <h3>Request a call back</h3>
+      <p>Fill-in your details below and we will get back to you within 30 minutes or less!</p>
+      
+      <form class="emergency-form" name="emergency">
+        <input type="text" name="name" placeholder="Name" required>
+        <input type="text" name="mobile" placeholder="Mobile" required>
+        <input type="email" name="email" placeholder="Email address" required>
+        <input type="text" name="services" placeholder="Services" required>
+        <button type="submit" class="emergency-submit-btn">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+
+   <section class="echoose-section">
+    <h2>Why choose our electrician?</h2>
+    <div class="echoose-grid">
+      
+  
+      <div class="echoose-card">
+        <i class="fa-solid fa-shield-halved"></i>
+        <p>Lifetime<br>Workmanship <br> Warranty</p>
+      </div>
+      
+    
+      <div class="echoose-card">
+        <i class="fa-solid fa-circle-check"></i>
+        <p>Money Back<br>Guarantee</p>
+      </div>
+      
+   
+      <div class="echoose-card">
+        <i class="fa-solid fa-truck-medical"></i>
+        <p>24/7 Emergency<br>Service</p>
+      </div>
+      
+
+      <div class="echoose-card">
+        <i class="fa-solid fa-star"></i>
+        <p>190+ 5-Star<br>Customer <br> Reviews</p>
+      </div>
+      
+  
+      <div class="echoose-card">
+        <i class="fa-solid fa-award"></i>
+        <p>Awarded For<br>Service <br> Excellence</p>
+      </div>
+      
+    </div>
+  </section>
+
+
+ <div class="econtainer">
+    <div class="etext-section">
+      <h1>Quality Workmanship</h1>
+      <p>
+        At electrical dreams, we understand that electrical emergencies can happen at any time. Whether it’s a power outage, faulty wiring, sparking outlets, or an electrical hazard, our emergency electricians are ready to respond quickly to restore safety and functionality to your home or business.
+      </p>
+      <p>
+        When you call us for an emergency electrical service, our licensed electricians will promptly assess the situation, identify the cause, and provide fast, effective repairs. We follow Australian safety standards and use high-quality equipment to resolve issues safely, preventing further risks or <br> damage.
+      </p>
+      <p>
+        Our lifetime workmanship warranty reflects our confidence in the reliability of our services. If you encounter electrical problems related to our repairs, we will be there to resolve them efficiently and professionally. Your safety is our top priority.
+      </p>
+      <p>
+        Choose Adelaide Urban Electrical for reliable emergency electrical services and get the help you need—day or night. With our expert team, you can have peace of mind knowing your electrical issues will be resolved quickly and safely.
+      </p>
+      <div class="ebuttons">
+        <button>Call Now</button>
+        <button >Send a Message</button>
+      </div>
+    </div>
+    <div class="eimage-section">
+      <img src="images/emergency2.jpg" alt="Electricians Team">
+    </div>
+  </div>
+  
+
+<section class="cta-section">
+    <div class="cta-text">
+      Get in Touch with Electric Dreams<br>Electrical Today
+    </div>
+    <a href="tel:+911234567890" class="cta-button">
+      Call (+91)1234567890
+    </a>
+  </section>
+
+
+   <div class="emergency-box">
+    <h2>Signs you need an emergency electrician</h2>
+    <p>
+      Many signs indicate when it’s time to call a 24 hour electrician for help with your electrical problems.
+      Here’s a quick list of what to look for:
+    </p>
+    <ul>
+      <li>
+        Smoke coming out of your outlets— Smoke from power outlets can signify that the wiring
+        in your home or business is faulty and needs to be replaced. If you don’t have an after-hours electrician
+        on hand to inspect the problem, it could cause a fire. If you see smoke or hear crackling sounds from an
+        outlet, turn off the power at the breaker box and call an expert.
+      </li>
+      <li>
+        Smell of burning electronics — When you suddenly smell burning electronics, something
+        might be wrong with your electrical system. If the smell is strong and seems to be coming from more than
+        one device in your home, it’s time to call an emergency electrician.
+      </li>
+      <li>
+       Sudden isolated loss of power — If there is a sudden loss of power over a small area or
+        within one room of your home, this could be due to a short circuit or blown fuse, or it could result
+        from faulty wiring that needs to be repaired immediately.
+      </li>
+      <li>
+        Circuit breaker keeps tripping or resetting — Circuit breakers are supposed to trip when
+        they sense too much current, but if they trip too often, there might be something wrong with the wiring,
+        or your breaker may be faulty.
+      </li>
+    </ul>
+  </div>
+
+
+<footer class="footer">
+    <!-- Logo & About -->
+    <div>
+      <img src="images/footer.png" alt="Logo" style="width:100px; height:100px; margin-bottom:10px;">
+      <p>
+        Voltaic Electrical provides expert residential, commercial, 
+        and emergency electrical services across Perth.
+      </p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-google"></i></a>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Lighting</a></li>
+        <li><a href="#">Private Power Poles</a></li>
+        <li><a href="#">Smoke Alarms</a></li>
+        <li><a href="#">EV Chargers</a></li>
+        <li><a href="#">Air Conditioning</a></li>
+        <li><a href="#">Thermographic Imaging</a></li>
+        <li><a href="#">View All</a></li>
+      </ul>
+    </div>
+
+    <!-- Company -->
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Service Areas</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Resources</a></li>
+        <li><a href="#">Sitemap</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact-info">
+      <h4>Get in Touch</h4>
+      <p><i class="fa fa-location-dot"></i> Location, Chennai</p>
+      <p><i class="fa fa-phone"></i> (+91)1234567890</p>
+      <p><i class="fa fa-envelope"></i> Support@electricdreams.com</p>
+    </div>
+  </footer>
+
+</body>
+</html>

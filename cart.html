@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart</title>
+     <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+ <div class="top-bar">
+    <div class="logo">
+       <a href="index.html">
+    <img src="images/logo.png" alt="logo">
+  </a>
+    </div>
+
+    <div class="top-right">
+      <a href="tel:+911234567890" class="call-btn">Call(+91)1234567890</a>
+      <a href="#" class="book-btn">Book Now</a>
+    </div>
+  </div>
+
+
+  <nav>
+  
+    <div class="search-box">
+      <i class="fas fa-search"></i>
+      <input type="text" placeholder="Search electricians">
+    </div>
+
+  
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+
+  
+      <div class="dropdown">
+        <a href="services.html" class="dropdown-toggle">
+          Services
+        </a>
+        <span class="dropdown-arrow" onclick="toggleDropdown(event)">
+          <i class="fas fa-chevron-down"></i>
+        </span>
+
+    
+        <div class="dropdown-menu">
+          <div>
+            <h3>Commercial services</h3>
+            <ul>
+              <li><a href="#">Commercial Lighting Installation</a></li>
+              <li><a href="#">Commercial Electrician</a></li>
+              <li><a href="#">Commercial Lighting</a></li>
+              <li><a href="#">Commercial Switchboard</a></li>
+              <li><a href="#">Electrical Testing & Tagging</a></li>
+              <li><a href="#">Electrical Maintenance</a></li>
+              <li><a href="#">Electrical Safety Inspection</a></li>
+              <li><a href="#">Emergency & Outdoor Security Lighting</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Residential services</h3>
+            <ul>
+              <li><a href="#">Air Conditioner Installation</a></li>
+              <li><a href="#">Appliance Installation</a></li>
+              <li><a href="#">CCTV & Alarm Installation</a></li>
+              <li><a href="#">Digital Antenna & TV Installation</a></li>
+              <li><a href="#">Electrical Safety Inspection</a></li>
+              <li><a href="#">Energy Assessment & Management</a></li>
+              <li><a href="#">Smart Home Installation</a></li>
+              <li><a href="#">Lighting, Fans and PowerPoints</a></li>
+              <li><a href="#">Smoke Alarm Installation</a></li>
+              <li><a href="#">Switchboard Health Check</a></li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>Why Choose Us?</h3>
+            <p>Trusted since 2015, we provide high-quality workmanship, competitive pricing, and outstanding customer service.</p>
+          </div>
+        </div>
+      </div>
+
+      <a href="emergencyelec.html">Emergency electrician</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="areasweservice.html">Areas we services</a>
+      <a href="account.html">Account</a>
+      <a href="#" class="cart" onclick="openCart()">Cart</a>
+
+<!-- Overlay + Cart Popup -->
+<div class="pop-overlay" id="cartOverlay">
+  <div class="cart-popup">
+    <button class="close-btn" onclick="closeCart()">✖</button>
+    <h2>Cart</h2>
+    <p><strong>Bulb/tubelight holder installation</strong></p>
+
+    <p>Add</p>
+    <div class="quantity-control">
+      <button>-</button>
+      <span>1</span>
+      <button>+</button>
+    </div>
+
+    <p>Amount: ₹109</p>
+
+    <div class="save-msg">Add ₹92 more to save on visitation fees</div>
+
+    <button class="book-btn">Book now</button>
+
+    <div class="offer-box">
+      <p><strong>Get visitation fees offer</strong><br>On orders above ₹200</p>
+      <a href="#">View more offers</a>
+    </div>
+
+    <div class="promise-box">
+      <p><strong>UC promise</strong></p>
+      <ul>
+        <li>Verified professionals</li>
+        <li>Hassle free booking</li>
+        <li>Transparent pricing</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+<script>
+  function openCart() {
+    document.getElementById('cartOverlay').style.display = 'flex';
+  }
+  function closeCart() {
+     window.location.href = 'addtocart.html';
+  }
+</script>
+    </div>
+  </nav>
+</header>
+
+<script>
+  function toggleDropdown(event) {
+    event.preventDefault();
+    event.stopPropagation();
+    document.querySelector('.dropdown').classList.toggle('open');
+  }
+
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('.dropdown')) {
+      document.querySelector('.dropdown').classList.remove('open');
+    }
+  });
+</script>
+    
+
+  <div class="ser-service-banner">
+    <span>Lighting Installation</span>
+    <strong>Book Online or Call to Book Your Services</strong>
+  </div>
+
+  <h2>Wall and ceiling Light</h2>
+  <div class="cart-grid">
+
+  <a href="addtocart.html" class="cart-box-link">
+    <div class="cart-box ">
+      <div class="cart-info">
+        <h3>Bulb/ Tubelight holder installation</h3>
+      <div class="cart-rating">
+  <i class="fas fa-star star"></i>
+  <span class="rating-text">5.67 (345k reviews)</span>
+</div>
+
+
+        <div class="cart-price-time">₹109 • <span style="color:#1a73e8;">20 mins</span></div>
+        <div class="cart-details">View Details</div>
+      </div>
+      <div class="cart-image">
+        <img src="images/img1.png" alt="Bulb holder">
+        <button class="cart-btn">Add</button>
+      </div>
+    </div>
+  </a>
+
+    <!-- Box 2 -->
+    <div class="cart-box">
+      <div class="cart-info">
+        <h3>CFL to LED replacement</h3>
+      <div class="cart-rating">
+  <i class="fas fa-star star"></i>
+  <span class="rating-text">5.67 (345k reviews)</span>
+</div>
+
+
+        <div class="cart-price-time">₹129 • <span style="color:#1a73e8;">20 mins</span></div>
+        <div class="cart-details">View Details</div>
+      </div>
+      <div class="cart-image">
+        <img src="images/img2.png" alt="LED bulb">
+        <button class="cart-btn">Add</button>
+      </div>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="cart-box">
+      <div class="cart-info">
+        <h3>Decorative lights installation (per 5m)</h3>
+      <div class="cart-rating">
+  <i class="fas fa-star star"></i>
+  <span class="rating-text">5.67 (345k reviews)</span>
+</div>
+
+
+        <div class="cart-price-time">₹119 • <span style="color:#1a73e8;">20 mins</span></div>
+        <div class="cart-details">View Details</div>
+      </div>
+      <div class="cart-image">
+        <img src="images/img3.png" alt="Decorative lights">
+        <button class="cart-btn">Add</button>
+      </div>
+    </div>
+
+    <!-- Box 4 -->
+    <div class="cart-box">
+      <div class="cart-info">
+        <h3>Decorative lights uninstallation (per 20m)</h3>
+      <div class="cart-rating">
+  <i class="fas fa-star star"></i>
+  <span class="rating-text">5.67 (345k reviews)</span>
+</div>
+
+
+        <div class="cart-price-time">₹148 • <span style="color:#1a73e8;">20 mins</span></div>
+        <div class="cart-details">View Details</div>
+      </div>
+      <div class="cart-image">
+        <img src="images/img3.png" alt="Lights uninstall">
+        <button class="cart-btn">Add</button>
+      </div>
+    </div>
+
+    <!-- Box 5 -->
+    <div class="cart-box">
+      <div class="cart-info">
+        <h3>Chandelier installation</h3>
+      <div class="cart-rating">
+  <i class="fas fa-star star"></i>
+  <span class="rating-text">5.67 (345k reviews)</span>
+</div>
+
+
+        <div class="cart-price-time">₹249 • <span style="color:#1a73e8;">40 mins</span></div>
+        <div class="cart-details">View Details</div>
+      </div>
+      <div class="cart-image">
+        <img src="images/img5.png" alt="Chandelier">
+        <button class="cart-btn">Add</button>
+      </div>
+    </div>
+
+    <!-- Box 6 -->
+    <div class="cart-box">
+      <div class="cart-info">
+        <h3>Wall lamp installation</h3>
+     <div class="cart-rating">
+  <i class="fas fa-star star"></i>
+  <span class="rating-text">5.67 (345k reviews)</span>
+</div>
+
+        <div class="cart-price-time">₹159 • <span style="color:#1a73e8;">25 mins</span></div>
+        <div class="cart-details">View Details</div>
+      </div>
+      <div class="cart-image">
+        <img src="images/img6.png" alt="Wall lamp">
+        <button class="cart-btn">Add</button>
+      </div>
+    </div>
+
+    <!-- Box 7 -->
+    <div class="cart-box">
+      <div class="cart-info">
+        <h3>Ceiling light replacement</h3>
+       <div class="cart-rating">
+  <i class="fas fa-star star"></i>
+  <span class="rating-text">5.67 (345k reviews)</span>
+</div>
+
+
+        <div class="cart-price-time">₹189 • <span style="color:#1a73e8;">30 mins</span></div>
+        <div class="cart-details">View Details</div>
+      </div>
+      <div class="cart-image">
+        <img src="images/img7.png" alt="Ceiling light">
+        <button class="cart-btn">Add</button>
+      </div>
+    </div>
+
+    <!-- Empty Box 8 -->
+    <div class="cart-box" style="visibility: hidden;"></div>
+
+  </div>
+
+ <section class="cta-section">
+    <div class="cta-text">
+      Get in Touch with Electric Dreams<br>Electrical Today
+    </div>
+    <a href="tel:+911234567890" class="cta-button">
+      Call (+91)1234567890
+    </a>
+  </section>
+
+
+    <footer class="footer">
+    <!-- Logo & About -->
+    <div>
+      <img src="images/footer.png" alt="Logo" style="width:100px; height:100px; margin-bottom:10px;">
+      <p>
+        Voltaic Electrical provides expert residential, commercial, 
+        and emergency electrical services across Perth.
+      </p>
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-google"></i></a>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <div>
+      <h4>Services</h4>
+      <ul>
+        <li><a href="#">Lighting</a></li>
+        <li><a href="#">Private Power Poles</a></li>
+        <li><a href="#">Smoke Alarms</a></li>
+        <li><a href="#">EV Chargers</a></li>
+        <li><a href="#">Air Conditioning</a></li>
+        <li><a href="#">Thermographic Imaging</a></li>
+        <li><a href="#">View All</a></li>
+      </ul>
+    </div>
+
+    <!-- Company -->
+    <div>
+      <h4>Company</h4>
+      <ul>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Service Areas</a></li>
+        <li><a href="#">Contact</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Resources</a></li>
+        <li><a href="#">Sitemap</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="contact-info">
+      <h4>Get in Touch</h4>
+      <p><i class="fa fa-location-dot"></i> Location, Chennai</p>
+      <p><i class="fa fa-phone"></i> (+91)1234567890</p>
+      <p><i class="fa fa-envelope"></i> Support@electricdreams.com</p>
+    </div>
+  </footer>
+
+</body>
+</html>
